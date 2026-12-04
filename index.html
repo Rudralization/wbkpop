@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Way Behind K-POP — Traditional Folk Music vs. Modern K-pop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-seal" aria-hidden="true"></span>
+        <span>Way Behind K-POP</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#roots" class="nav-link">Traditional roots</a>
+        <a href="#evolution" class="nav-link">Historical timeline</a>
+        <a href="#kpop" class="nav-link">Modern K-pop</a>
+        <a href="#survey" class="nav-link">2025 survey data</a>
+        <a href="#comparison" class="nav-link">Comparison</a>
+        <a href="#sources" class="nav-link">Sources</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">
+          <svg class="icon" id="theme-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon" id="theme-sun" viewBox="0 0 24 24" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-meta">
+              <span class="seal-mark" aria-hidden="true"></span>
+              <span>Korean Culture</span>
+              <span>·</span>
+              <span>Aryal Sunil</span>
+              <span>·</span>
+              <span>Professor Hans Johnson</span>
+            </div>
+
+            <h1 class="hero-title">From village folk songs to global K-pop</h1>
+
+            <p class="hero-subhead">
+              Although Korean music has evolved from traditional folk music to modern K-pop, traditional music remains an important part of Korea's cultural identity.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#roots" class="btn btn-hero btn-primary">
+                <span>Explore the research</span>
+                <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <a href="#videos" class="btn btn-hero btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                <span>Watch real performances</span>
+              </a>
+            </div>
+
+            <div class="audio-bar" aria-label="Korean music listening player">
+              <div class="track-list" role="tablist" aria-label="Select Korean music track">
+                <button class="track-row is-active" type="button" data-track="miryang">
+                  <span class="track-row-icon" aria-hidden="true">
+                    <svg class="icon icon-play" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg>
+                    <svg class="icon icon-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg>
+                  </span>
+                  <span class="track-row-text">
+                    <span class="track-row-title">Miryang Arirang</span>
+                    <span class="track-row-sub">Traditional folk song · Korea Copyright Commission · 0:49</span>
+                  </span>
+                </button>
+
+                <button class="track-row" type="button" data-track="jindo">
+                  <span class="track-row-icon" aria-hidden="true">
+                    <svg class="icon icon-play" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg>
+                    <svg class="icon icon-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg>
+                  </span>
+                  <span class="track-row-text">
+                    <span class="track-row-title">Jindo Arirang</span>
+                    <span class="track-row-sub">Southern tori folk song · Korea Copyright Commission · 1:32</span>
+                  </span>
+                </button>
+
+                <button class="track-row" type="button" data-track="gangnam">
+                  <span class="track-row-icon" aria-hidden="true">
+                    <svg class="icon icon-play" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg>
+                    <svg class="icon icon-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg>
+                  </span>
+                  <span class="track-row-text">
+                    <span class="track-row-title">Gangnam Style</span>
+                    <span class="track-row-sub">PSY (2012) · Global K-pop · Billboard Hot 100 #2</span>
+                  </span>
+                </button>
+              </div>
+
+              <div class="audio-progress-row" id="audio-progress-row">
+                <div class="audio-rail" id="audio-rail">
+                  <div class="audio-fill" id="audio-fill"></div>
+                </div>
+                <span class="audio-time tabular" id="audio-time">0:00 / 0:49</span>
+              </div>
+
+              <div class="yt-audio-hidden" aria-hidden="true">
+                <iframe id="hero-yt-frame" title="PSY Gangnam Style Audio" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media"></iframe>
+              </div>
+
+              <audio id="arirang-audio" preload="metadata" src="media/audio/miryang_arirang.mp3"></audio>
+            </div>
+          </div>
+
+          <figure class="hero-cd-showcase">
+            <div class="gramophone-assembly" id="gramophone-assembly">
+              <!-- Layer 1: Korean Sumi-e Ink Mountains, Munyang Waves & Cherry Blossom Branch -->
+              <svg class="gramo-layer gramo-backdrop" viewBox="0 0 600 520" aria-hidden="true">
+                <defs>
+                  <linearGradient id="inkMtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="currentColor" stop-opacity="0.14"/>
+                    <stop offset="75%" stop-color="currentColor" stop-opacity="0.04"/>
+                    <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="inkMtnFront" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="currentColor" stop-opacity="0.22"/>
+                    <stop offset="70%" stop-color="currentColor" stop-opacity="0.07"/>
+                    <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+                  </linearGradient>
+                  <radialGradient id="petalGrad" cx="50%" cy="75%" r="75%">
+                    <stop offset="0%" stop-color="#d85b7c"/>
+                    <stop offset="45%" stop-color="#f5a3b7"/>
+                    <stop offset="100%" stop-color="#ffe6ec"/>
+                  </radialGradient>
+                  <g id="petal">
+                    <path d="M 0 0 C -7 -6, -10 -17, -3 -23 C -1 -21, 0 -19, 0 -19 C 0 -19, 1 -21, 3 -23 C 10 -17, 7 -6, 0 0 Z" fill="url(#petalGrad)" stroke="#e48aa2" stroke-width="0.4"/>
+                  </g>
+                  <g id="blossom">
+                    <use href="#petal" transform="rotate(0)"/>
+                    <use href="#petal" transform="rotate(72)"/>
+                    <use href="#petal" transform="rotate(144)"/>
+                    <use href="#petal" transform="rotate(216)"/>
+                    <use href="#petal" transform="rotate(288)"/>
+                    <circle cx="0" cy="0" r="3.2" fill="#b93b5e"/>
+                    <g stroke="#f2c97d" stroke-width="0.7">
+                      <line x1="0" y1="0" x2="0" y2="-6"/><circle cx="0" cy="-6.5" r="0.9" fill="#f7d88c" stroke="none"/>
+                      <line x1="0" y1="0" x2="5.5" y2="-2"/><circle cx="6" cy="-2.2" r="0.9" fill="#f7d88c" stroke="none"/>
+                      <line x1="0" y1="0" x2="3.5" y2="5"/><circle cx="3.8" cy="5.5" r="0.9" fill="#f7d88c" stroke="none"/>
+                      <line x1="0" y1="0" x2="-3.5" y2="5"/><circle cx="-3.8" cy="5.5" r="0.9" fill="#f7d88c" stroke="none"/>
+                      <line x1="0" y1="0" x2="-5.5" y2="-2"/><circle cx="-6" cy="-2.2" r="0.9" fill="#f7d88c" stroke="none"/>
+                    </g>
+                  </g>
+                  <g id="munyangArc" fill="none" stroke="currentColor" stroke-opacity="0.12" stroke-width="1">
+                    <path d="M -44 0 A 44 44 0 0 1 44 0"/>
+                    <path d="M -35 0 A 35 35 0 0 1 35 0"/>
+                    <path d="M -26 0 A 26 26 0 0 1 26 0"/>
+                    <path d="M -17 0 A 17 17 0 0 1 17 0"/>
+                    <path d="M -8 0 A 8 8 0 0 1 8 0"/>
+                  </g>
+                </defs>
+
+                <!-- Subtle acoustic aura arcs -->
+                <circle cx="272" cy="292" r="205" fill="none" stroke="currentColor" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="220 90"/>
+                <circle cx="272" cy="292" r="238" fill="none" stroke="currentColor" stroke-opacity="0.045" stroke-width="1" stroke-dasharray="180 140"/>
+
+                <!-- Traditional Korean Munyang wave arcs -->
+                <use href="#munyangArc" transform="translate(92, 268)"/>
+                <use href="#munyangArc" transform="translate(518, 392)"/>
+                <use href="#munyangArc" transform="translate(556, 424)"/>
+                <use href="#munyangArc" transform="translate(486, 424)"/>
+
+                <!-- Sumi-e Ink-Wash Mountains (lower left) -->
+                <path d="M 8 365 Q 52 292, 94 326 T 174 286 L 228 365 Z" fill="url(#inkMtnBack)"/>
+                <path d="M -6 418 Q 38 334, 78 358 Q 112 318, 148 356 Q 178 340, 212 418 Z" fill="url(#inkMtnFront)"/>
+
+                <!-- Cherry Blossom (Beotkkot) Branch (top right) -->
+                <g stroke="#4a3126" stroke-linecap="round" fill="none">
+                  <path d="M 596 138 C 556 130, 520 108, 478 72" stroke-width="3.2"/>
+                  <path d="M 548 124 C 522 146, 512 182, 526 226" stroke-width="2.1"/>
+                  <path d="M 512 102 C 488 98, 464 104, 444 94" stroke-width="1.6"/>
+                  <path d="M 568 131 C 556 154, 558 176, 574 196" stroke-width="1.5"/>
+                </g>
+
+                <!-- Blossoms along branch -->
+                <use href="#blossom" transform="translate(476, 70) scale(0.88) rotate(12)"/>
+                <use href="#blossom" transform="translate(446, 94) scale(0.68) rotate(-22)"/>
+                <use href="#blossom" transform="translate(508, 102) scale(1.02) rotate(28)"/>
+                <use href="#blossom" transform="translate(544, 126) scale(0.95) rotate(-14)"/>
+                <use href="#blossom" transform="translate(520, 168) scale(0.82) rotate(35)"/>
+                <use href="#blossom" transform="translate(526, 222) scale(0.74) rotate(-8)"/>
+                <use href="#blossom" transform="translate(572, 164) scale(0.78) rotate(18)"/>
+
+                <!-- Floating cherry blossom petals -->
+                <g class="floating-petals">
+                  <use href="#blossom" transform="translate(182, 142) scale(0.52) rotate(-28)"/>
+                  <use href="#petal" transform="translate(114, 304) scale(0.72) rotate(48)"/>
+                  <use href="#blossom" transform="translate(138, 412) scale(0.44) rotate(15)"/>
+                  <use href="#petal" transform="translate(408, 488) scale(0.78) rotate(128)"/>
+                  <use href="#petal" transform="translate(454, 42) scale(0.62) rotate(-42)"/>
+                </g>
+              </svg>
+
+              <!-- Layer 2: Sculpted Dark-Walnut Wooden Turntable Plinth & Brass Speed Knob -->
+              <svg class="gramo-layer gramo-plinth" viewBox="0 0 600 520" aria-hidden="true">
+                <defs>
+                  <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#120c07" stop-opacity="0.46"/>
+                    <stop offset="68%" stop-color="#120c07" stop-opacity="0.18"/>
+                    <stop offset="100%" stop-color="#120c07" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="walnutBody" x1="15%" y1="10%" x2="85%" y2="90%">
+                    <stop offset="0%" stop-color="#6e462a"/>
+                    <stop offset="38%" stop-color="#472a16"/>
+                    <stop offset="78%" stop-color="#2a170b"/>
+                    <stop offset="100%" stop-color="#1b0e06"/>
+                  </linearGradient>
+                  <linearGradient id="walnutRim" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#9a6943"/>
+                    <stop offset="50%" stop-color="#56341c"/>
+                    <stop offset="100%" stop-color="#2d190b"/>
+                  </linearGradient>
+                  <radialGradient id="brassKnob" cx="35%" cy="32%" r="68%">
+                    <stop offset="0%" stop-color="#fff0c2"/>
+                    <stop offset="35%" stop-color="#d8b167"/>
+                    <stop offset="78%" stop-color="#8b6429"/>
+                    <stop offset="100%" stop-color="#4e3511"/>
+                  </radialGradient>
+                </defs>
+
+                <!-- Ambient drop shadow on paper -->
+                <ellipse cx="290" cy="322" rx="205" ry="188" fill="url(#floorShadow)"/>
+
+                <!-- Sculpted side arm & speed-control wing -->
+                <path d="M 382 198 L 494 268 C 504 275, 504 288, 492 298 L 460 326 L 456 392 C 454 405, 440 412, 426 406 L 392 390 Z" fill="url(#walnutBody)" stroke="url(#walnutRim)" stroke-width="2"/>
+
+                <!-- Main circular walnut plinth (3D stepped edge) -->
+                <circle cx="272" cy="304" r="174" fill="#231208"/>
+                <circle cx="272" cy="295" r="174" fill="url(#walnutBody)" stroke="url(#walnutRim)" stroke-width="2.5"/>
+                <circle cx="272" cy="295" r="166" fill="none" stroke="rgba(255,224,185,0.16)" stroke-width="1"/>
+
+                <!-- Brass speed control knob -->
+                <circle cx="444" cy="382" r="16" fill="#3a250e"/>
+                <circle cx="444" cy="378" r="15" fill="url(#brassKnob)" stroke="#fbe6b2" stroke-width="0.8"/>
+                <circle cx="444" cy="378" r="11" fill="none" stroke="rgba(78,53,17,0.45)" stroke-width="0.8" stroke-dasharray="2 2"/>
+              </svg>
+
+              <!-- Layer 3: Full 12-Inch Grooved Vinyl Record + Spinning Center Label -->
+              <div class="vinyl-platter">
+                <button class="vinyl-record" id="cd-disc" type="button" aria-label="Play or pause current track">
+                  <span class="vinyl-grooves" aria-hidden="true"></span>
+                  <span class="vinyl-label-frame">
+                    <img id="cd-art" src="media/photos/trad_04.jpg" alt="Miryang Arirang artwork">
+                  </span>
+                </button>
+                <!-- Stationary studio light reflection across spinning grooves -->
+                <span class="vinyl-sheen" aria-hidden="true"></span>
+                <span class="vinyl-spindle" aria-hidden="true"></span>
+              </div>
+
+              <!-- Layer 4: Interactive Antique-Brass Tonearm & Stylus -->
+              <svg class="gramo-layer gramo-tonearm" viewBox="0 0 600 520" aria-hidden="true">
+                <defs>
+                  <linearGradient id="brassTube" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f7e3af"/>
+                    <stop offset="45%" stop-color="#c99e52"/>
+                    <stop offset="100%" stop-color="#6e4f1f"/>
+                  </linearGradient>
+                  <linearGradient id="cartridgeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f5dfaa"/>
+                    <stop offset="55%" stop-color="#b88c42"/>
+                    <stop offset="100%" stop-color="#694a1c"/>
+                  </linearGradient>
+                </defs>
+                <!-- Tonearm pivot collar -->
+                <circle cx="464" cy="272" r="18" fill="url(#cartridgeGold)" stroke="#5b3f16" stroke-width="1.2"/>
+                <g class="tonearm-swing">
+                  <!-- Tapered brass tonearm rod -->
+                  <path d="M 464 272 L 380 334" stroke="rgba(0,0,0,0.42)" stroke-width="10" stroke-linecap="round" transform="translate(2, 6)"/>
+                  <path d="M 464 272 L 380 334" stroke="url(#brassTube)" stroke-width="8.5" stroke-linecap="round"/>
+                  <path d="M 462 271 L 379 332" stroke="rgba(255,248,224,0.6)" stroke-width="1.6" stroke-linecap="round"/>
+                  <!-- Stylus needle & ruby tip -->
+                  <line x1="362" y1="348" x2="353" y2="361" stroke="#f3d999" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="353" cy="361" r="2.2" fill="#c94a4b"/>
+                  <line x1="373" y1="348" x2="380" y2="358" stroke="#d8b26a" stroke-width="1.8" stroke-linecap="round"/>
+                  <!-- Sculpted brass cartridge headshell -->
+                  <g transform="translate(373, 339) rotate(-36)">
+                    <rect x="-18" y="-9" width="32" height="18" rx="4" fill="url(#cartridgeGold)" stroke="#5c4017" stroke-width="1.2"/>
+                    <rect x="-14" y="-5" width="22" height="10" rx="2" fill="none" stroke="rgba(255,246,218,0.45)" stroke-width="0.8"/>
+                  </g>
+                </g>
+              </svg>
+
+              <!-- Layer 5: Ornate 3/4-Perspective Scalloped Brass Morning-Glory Horn -->
+              <svg class="gramo-layer gramo-horn" viewBox="0 0 600 520" aria-hidden="true">
+                <defs>
+                  <linearGradient id="hornNeck" x1="10%" y1="0%" x2="90%" y2="100%">
+                    <stop offset="0%" stop-color="#faebb9"/>
+                    <stop offset="28%" stop-color="#d8af62"/>
+                    <stop offset="65%" stop-color="#966c2c"/>
+                    <stop offset="100%" stop-color="#4a310e"/>
+                  </linearGradient>
+                  <linearGradient id="hornOuterShell" x1="0%" y1="15%" x2="100%" y2="85%">
+                    <stop offset="0%" stop-color="#f7e3ab"/>
+                    <stop offset="35%" stop-color="#cea255"/>
+                    <stop offset="75%" stop-color="#845c22"/>
+                    <stop offset="100%" stop-color="#4e3410"/>
+                  </linearGradient>
+                  <radialGradient id="hornThroat" cx="74%" cy="56%" r="68%">
+                    <stop offset="0%" stop-color="#1e1205"/>
+                    <stop offset="24%" stop-color="#4c3210"/>
+                    <stop offset="54%" stop-color="#986f2f"/>
+                    <stop offset="82%" stop-color="#d8b064"/>
+                    <stop offset="100%" stop-color="#fae9b7"/>
+                  </radialGradient>
+                  <linearGradient id="hornLip" x1="0%" y1="0%" x2="80%" y2="100%">
+                    <stop offset="0%" stop-color="#fff7d6"/>
+                    <stop offset="45%" stop-color="#dfb76c"/>
+                    <stop offset="100%" stop-color="#7c5620"/>
+                  </linearGradient>
+                  <filter id="hornDrop" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="-8" dy="16" stdDeviation="11" flood-color="#120b05" flood-opacity="0.38"/>
+                  </filter>
+                </defs>
+
+                <g filter="url(#hornDrop)">
+                  <!-- Curved brass elbow & tapered gooseneck -->
+                  <path d="M 454 278 C 498 268, 524 226, 514 176 C 504 128, 466 96, 420 92 L 404 148 C 442 152, 470 172, 476 198 C 482 224, 468 248, 446 262 Z" fill="url(#hornNeck)" stroke="#5b3f16" stroke-width="1.2"/>
+                  <!-- Turned brass collar rings on elbow -->
+                  <path d="M 447 258 C 460 264, 466 273, 461 281" fill="none" stroke="#fff0c2" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M 480 150 C 494 144, 505 150, 510 162" fill="none" stroke="rgba(255,244,208,0.52)" stroke-width="2.2" stroke-linecap="round"/>
+
+                  <!-- 3/4 Outer fluted brass bell body (visible right/back curve tapering into neck) -->
+                  <path d="M 358 18 C 412 24, 444 68, 442 118 C 440 168, 408 214, 356 238 L 328 196 L 344 58 Z" fill="url(#hornOuterShell)" stroke="#69491a" stroke-width="1.2"/>
+                  <!-- Outer shell specular flute lines -->
+                  <path d="M 382 34 C 414 56, 430 88, 434 118" fill="none" stroke="rgba(255,246,216,0.48)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M 398 72 C 418 92, 430 112, 434 130" fill="none" stroke="rgba(62,40,12,0.36)" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M 378 218 C 408 194, 428 164, 436 138" fill="none" stroke="rgba(48,30,8,0.45)" stroke-width="1.8" stroke-linecap="round"/>
+
+                  <!-- Oblique 3/4 Scalloped Morning-Glory Bell Mouth (opening toward upper-left) -->
+                  <path d="
+                    M 358 18
+                    C 380 22, 392 44, 388 70
+                    C 402 88, 402 118, 390 142
+                    C 396 168, 386 198, 366 212
+                    C 358 236, 334 246, 314 232
+                    C 294 234, 278 214, 282 186
+                    C 266 164, 268 130, 284 106
+                    C 278 78, 292 48, 316 40
+                    C 326 20, 342 14, 358 18 Z"
+                    fill="url(#hornThroat)"
+                    stroke="url(#hornLip)"
+                    stroke-width="3.2"/>
+
+                  <!-- 3D Inner Petal Ridges converging deep into the off-center acoustic throat (372, 134) -->
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M 372 134 C 368 94, 362 54, 358 18" stroke="rgba(255,247,218,0.52)" stroke-width="1.7"/>
+                    <path d="M 372 134 C 378 110, 384 88, 388 70" stroke="rgba(42,26,6,0.44)" stroke-width="1.5"/>
+                    <path d="M 372 134 C 380 138, 386 140, 390 142" stroke="rgba(255,247,218,0.38)" stroke-width="1.4"/>
+                    <path d="M 372 134 C 370 164, 368 190, 366 212" stroke="rgba(42,26,6,0.48)" stroke-width="1.6"/>
+                    <path d="M 372 134 C 350 172, 330 206, 314 232" stroke="rgba(255,247,218,0.45)" stroke-width="1.7"/>
+                    <path d="M 372 134 C 338 158, 306 174, 282 186" stroke="rgba(42,26,6,0.46)" stroke-width="1.8"/>
+                    <path d="M 372 134 C 338 122, 308 114, 284 106" stroke="rgba(255,247,218,0.55)" stroke-width="1.9"/>
+                    <path d="M 372 134 C 350 98, 330 66, 316 40" stroke="rgba(42,26,6,0.4)" stroke-width="1.6"/>
+                  </g>
+
+                  <!-- Fine floral chasing engraved along the inner golden petals -->
+                  <g fill="none" stroke="rgba(255,244,210,0.36)" stroke-width="1.05">
+                    <path d="M 338 142 C 318 148, 302 136, 306 118 C 312 132, 326 134, 338 142 Z"/>
+                    <path d="M 344 134 C 330 116, 334 96, 350 92 C 344 108, 350 122, 344 134 Z"/>
+                    <path d="M 346 152 C 332 170, 312 172, 304 156 C 318 158, 334 152, 346 152 Z"/>
+                    <circle cx="326" cy="140" r="3.5"/>
+                    <path d="M 308 98 Q 324 80, 346 82"/>
+                    <path d="M 302 178 Q 324 194, 348 184"/>
+                  </g>
+
+                  <!-- Deep recessed throat shadow -->
+                  <ellipse cx="373" cy="134" rx="13" ry="22" transform="rotate(-10 373 134)" fill="#1b1004" opacity="0.86"/>
+                </g>
+              </svg>
+            </div>
+
+            <figcaption class="cd-hero-caption">
+              <span id="cd-caption-title">Miryang Arirang — National Gugak Center Orchestra</span>
+              <span class="figure-credit" id="cd-status">Ready · Click record to play</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roots">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 01 · Traditional Korean music</span>
+          </div>
+          <h2 class="section-title">Hyangto minyo, pansori, and gugak</h2>
+          <p class="section-lead">
+            Long before commercial studios or global streaming, Korean music grew out of village fields, seasonal ceremonies, and live courtyard storytelling.
+          </p>
+        </div>
+
+        <div class="editorial-rows">
+          <div class="editorial-row">
+            <article class="prose-card">
+              <h3>Local folk songs passed down orally</h3>
+              <p>
+                Local songs sung by non-professional villagers are called <span class="korean-term">hyangto minyo · 향토민요</span>. No single composer wrote them. Instead, communities created them together and passed them down orally across generations. Because singers adapted lyrics and tunes to their own regions, these songs preserved local dialects and distinct regional melodic modes called <span class="korean-term">tori · 토리</span> (E. Choi, National Folk Museum of Korea).
+              </p>
+            </article>
+
+            <figure class="photo-card">
+              <div class="figure-img-wrap">
+                <img src="media/photos/hist_01.jpg" alt="Kim Hong-do genre painting The Musicians from around 1768" data-zoom data-credit="Kim Hong-do, The Musicians (c. 1768), Musée Guimet — Photo: Ismoon (CC BY-SA 4.0)">
+              </div>
+              <figcaption>
+                <span class="photo-title">Kim Hong-do, The Musicians (c. 1768)</span>
+                <span class="photo-meta">Joseon-era genre painting depicting everyday Korean musicians · Photo: Ismoon (CC BY-SA 4.0)</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="editorial-row">
+            <article class="prose-card">
+              <h3>Pansori and interactive storytelling</h3>
+              <p>
+                In <span class="korean-term">pansori · 판소리</span>, one solo singer (<span class="korean-term">sorikkun</span>) tells a dramatic story while one drummer (<span class="korean-term">gosu</span>) keeps pace on a wooden barrel drum (<span class="korean-term">buk</span>). Holding only a folding fan, the singer combines singing (<span class="korean-term">chang</span>), spoken narration (<span class="korean-term">aniri</span>), and body gestures (<span class="korean-term">neoreumsae</span>). Both drummer and listeners shout encouraging calls called <span class="korean-term">chuimsae · 추임새</span>—such as "eolssigu" and "jota"—turning the audience into active participants. Designated National Intangible Cultural Heritage in 1964, pansori was selected as a UNESCO Masterpiece in 2003 and added to UNESCO's Representative List in 2008 (Korea Heritage Service).
+              </p>
+            </article>
+
+            <figure class="photo-card">
+              <div class="figure-img-wrap">
+                <img src="media/photos/trad_02.jpg" alt="Simcheongga pansori performance at the National Theater of Korea" data-zoom data-credit="The National Theater of Korea Simcheongga — Photo: Korea.net / KOCIS (CC BY-SA 2.0)">
+              </div>
+              <figcaption>
+                <span class="photo-title">Simcheongga at the National Theater of Korea</span>
+                <span class="photo-meta">Solo singer with folding fan and drummer on buk drum · Photo: Korea.net / KOCIS (CC BY-SA 2.0)</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="editorial-row">
+            <article class="prose-card">
+              <h3>Gugak as national music</h3>
+              <p>
+                These traditions are grouped under <span class="korean-term">gugak · 국악</span>, literally meaning national music. The Korean Empire officially adopted the term in 1907 to distinguish Korean court music from a new Western-style military band. After liberation in 1945 and the opening of the National Gugak Center in 1951, gugak encompassed royal court music, chamber music (<span class="korean-term">pungnyu</span>), pansori, local folk songs, religious music, traditional dance, and folk plays. Under the Gugak Promotion Act enforced in July 2024, South Korean law protects both traditional arts and new creative reinterpretations (Kim, National Gugak Center).
+              </p>
+            </article>
+
+            <figure class="photo-card">
+              <div class="figure-img-wrap">
+                <img src="media/photos/trad_03.jpg" alt="World Pansori Festival 2023 in Jung-gu, Seoul" data-zoom data-credit="World Pansori Festival (Nov. 7, 2023, Seoul) — Photo: Republic of Korea (CC BY-SA 2.0)">
+              </div>
+              <figcaption>
+                <span class="photo-title">World Pansori Festival in Seoul (2023)</span>
+                <span class="photo-meta">Contemporary live performance preserving traditional vocal storytelling · Photo: Republic of Korea (CC BY-SA 2.0)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="explorer-panel">
+          <div class="explorer-header">
+            <div>
+              <h3 style="font-size:18px;font-weight:500;">Traditional categories and vocabulary</h3>
+              <p class="photo-meta">National Folk Museum of Korea and Korea Heritage Service</p>
+            </div>
+            <div class="explorer-tabs" role="tablist" aria-label="Traditional music categories">
+              <button class="tab-btn is-active" type="button" data-explorer="minyo">Three folk song types</button>
+              <button class="tab-btn" type="button" data-explorer="tori">Regional tori modes</button>
+              <button class="tab-btn" type="button" data-explorer="pansori">Five surviving pansori</button>
+            </div>
+          </div>
+          <div class="explorer-grid" id="explorer-grid"></div>
+        </div>
+
+        <div class="video-section-head" id="videos">
+          <h3>Traditional folk performances</h3>
+          <span class="figure-credit">National Gugak Center, UNESCO, and traditional ensembles</span>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="wT0FKGWYzyc" data-yt-title="National Gugak Center Folk Music Troupe" aria-label="Play National Gugak Center Folk Music Troupe">
+                <img src="https://i.ytimg.com/vi/wT0FKGWYzyc/hqdefault.jpg" alt="National Gugak Center Folk Music Troupe thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">National Gugak Center Folk Music Troupe — Folk Music in All Its Colors</div>
+              <p class="video-desc">Official YouTube recording from the National Gugak Center (@gugak1951) showcasing traditional Korean folk instruments and vocal styles.</p>
+              <a class="video-source-link" href="https://youtu.be/wT0FKGWYzyc" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube (@gugak1951)</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="gZrUAC6ZQBw" data-yt-title="UNESCO Intangible Cultural Heritage: The Pansori Epic Chant" aria-label="Play UNESCO Pansori Epic Chant">
+                <img src="https://i.ytimg.com/vi/gZrUAC6ZQBw/hqdefault.jpg" alt="UNESCO Pansori Epic Chant thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">UNESCO Intangible Cultural Heritage — The Pansori Epic Chant</div>
+              <p class="video-desc">Official UNESCO archival documentary presenting solo vocal narration, folding fan gestures, buk drumming, and live audience chuimsae.</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=gZrUAC6ZQBw" target="_blank" rel="noopener noreferrer">
+                <span>Watch on UNESCO YouTube</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="Yrz49xxOC24" data-yt-title="UNESCO: Arirang, lyrical folk song in the Republic of Korea" aria-label="Play UNESCO Arirang folk song video">
+                <img src="https://i.ytimg.com/vi/Yrz49xxOC24/hqdefault.jpg" alt="UNESCO Arirang lyrical folk song thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">UNESCO — Arirang, Lyrical Folk Song in the Republic of Korea</div>
+              <p class="video-desc">Official UNESCO Intangible Cultural Heritage video showing how Arirang carries regional tori melodies across generations of Korean villagers and singers.</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=Yrz49xxOC24" target="_blank" rel="noopener noreferrer">
+                <span>Watch on UNESCO YouTube</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="t1U4Qg-EEd0" data-yt-title="Traditional Korean Samulnori Performance" aria-label="Play Traditional Korean Samulnori">
+                <img src="https://i.ytimg.com/vi/t1U4Qg-EEd0/hqdefault.jpg" alt="Traditional Korean Samulnori percussion performance thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">Samdo Samulnori — Traditional Korean Folk Percussion</div>
+              <p class="video-desc">Live stage performance of Samulnori featuring the four traditional Korean folk percussion instruments rooted in rural farmers' music (pungmul).</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=t1U4Qg-EEd0" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evolution">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 02 · Historical evolution (1907–2024)</span>
+          </div>
+          <h2 class="section-title">How Korean music moved from village to mass media</h2>
+          <p class="section-lead">
+            Select each historical period to see how professional singers, recording technology, radio, modified instruments, and music videos reshaped Korean music long before modern K-pop.
+          </p>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline-nav" role="tablist" aria-label="Historical eras of Korean music">
+            <button class="timeline-step is-active" type="button" data-era="1907">
+              <span class="timeline-year tabular">1907</span>
+              <span class="timeline-label">Gugak &amp; tongsok minyo</span>
+            </button>
+            <button class="timeline-step" type="button" data-era="1923">
+              <span class="timeline-year tabular">1923 – 1956</span>
+              <span class="timeline-label">Daejunggayo, radio &amp; records</span>
+            </button>
+            <button class="timeline-step" type="button" data-era="1960s">
+              <span class="timeline-year tabular">1960s – 1975</span>
+              <span class="timeline-label">Changjak gugak &amp; censorship</span>
+            </button>
+            <button class="timeline-step" type="button" data-era="1990s">
+              <span class="timeline-year tabular">1990s</span>
+              <span class="timeline-label">Youth rap, CDs &amp; idol system</span>
+            </button>
+            <button class="timeline-step" type="button" data-era="2012">
+              <span class="timeline-year tabular">2012 – 2024</span>
+              <span class="timeline-label">Global charts &amp; 2024 Gugak Act</span>
+            </button>
+          </div>
+
+          <div class="timeline-detail" aria-live="polite">
+            <div class="timeline-detail-copy">
+              <span class="timeline-detail-era tabular" id="tl-era"></span>
+              <h3 class="timeline-detail-title" id="tl-title"></h3>
+              <p class="timeline-detail-body" id="tl-body"></p>
+              <ul class="timeline-facts" id="tl-facts"></ul>
+            </div>
+            <figure class="timeline-photo">
+              <img id="tl-img" src="media/photos/trad_01.jpg" alt="Historical Korean music archive photograph" data-zoom>
+              <figcaption class="photo-meta" id="tl-credit"></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kpop">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 03 · Modern K-pop &amp; the Korean Wave</span>
+          </div>
+          <h2 class="section-title">The agency-idol system and global streaming</h2>
+          <p class="section-lead">
+            Modern K-pop emerged in the late 1990s as a distinct genre within Korean popular music—separate from trot, rock, hip-hop, and indie—combining electronic production, group choreography, and structured artist training.
+          </p>
+        </div>
+
+        <div class="kpop-top-grid">
+          <article class="prose-card">
+            <h3>Sound, choreography, and training</h3>
+            <p>
+              Musically, K-pop mixes electronic music and hip-hop with pop, R&amp;B, rock, and jazz, relying on catchy "hook song" choruses and Korean-English lyrics while incorporating trot or gugak elements only occasionally (National Folk Museum of Korea).
+            </p>
+            <p>
+              Synchronized group dancing—especially repeatable "point choreography" moves that fans share online—is central to the genre. Agencies such as SM Entertainment and JYP Entertainment built the agency-idol system, training artists in vocals, dance, rap, acting, and languages before debut, from H.O.T. in the 1990s to global groups such as BTS, BLACKPINK, TWICE, NewJeans, and aespa.
+            </p>
+          </article>
+
+          <div class="kpop-photo-pair">
+            <figure class="photo-card">
+              <div class="figure-img-wrap">
+                <img src="media/photos/kpop_02.jpg" alt="Red Velvet at Music Bank fan meeting in June 2024" data-zoom data-credit="Red Velvet Music Bank Mini Fan Meeting (June 2024) — Photo: TV10 (CC BY 3.0)">
+              </div>
+              <figcaption>
+                <span class="photo-title">Red Velvet at Music Bank (2024)</span>
+                <span class="photo-meta">Broadcast music programs and fan culture · Photo: TV10 (CC BY 3.0)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <div class="figure-img-wrap">
+                <img src="media/photos/kpop_01.jpg" alt="Crayon Pop performing at the 2015 Summer K-POP Festival" data-zoom data-credit="Crayon Pop at 2015 Summer K-POP Festival — Photo: Jeon Han / Korea.net (CC BY-SA 2.0)">
+              </div>
+              <figcaption>
+                <span class="photo-title">Summer K-POP Festival (2015)</span>
+                <span class="photo-meta">Synchronized point choreography on stage · Photo: Jeon Han / Korea.net (CC BY-SA 2.0)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="video-section-head">
+          <h3>Milestone K-pop music videos</h3>
+          <span class="figure-credit">Official artist and label channels</span>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="9bZkp7q19f0" data-yt-title="PSY - GANGNAM STYLE Official MV" aria-label="Play PSY Gangnam Style Official MV">
+                <img src="https://i.ytimg.com/vi/9bZkp7q19f0/hqdefault.jpg" alt="PSY Gangnam Style thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">PSY — "Gangnam Style" (2012, officialpsy)</div>
+              <p class="video-desc">Reached number two on the Billboard Hot 100 in 2012, demonstrating how online video and social media carried Korean popular music worldwide (Y. Choi, National Archives of Korea).</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=9bZkp7q19f0" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube (officialpsy)</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="pBuZEGYXA6E" data-yt-title="BTS - IDOL Official MV" aria-label="Play BTS IDOL Official MV">
+                <img src="https://i.ytimg.com/vi/pBuZEGYXA6E/hqdefault.jpg" alt="BTS IDOL Official MV thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">BTS — "IDOL" (2018, HYBE LABELS)</div>
+              <p class="video-desc">Released in the same year BTS topped the Billboard album chart with a Korean-language album (May 2018), blending modern pop production with traditional Korean rhythms and chuimsae calls.</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=pBuZEGYXA6E" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube (HYBE LABELS)</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="video-section-head">
+          <h3>Live K-pop concerts</h3>
+          <span class="figure-credit">NPR Music Tiny Desk live performances</span>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="gFYAXsa7pe8" data-yt-title="BTS: Tiny Desk (Home) Concert" aria-label="Play BTS Tiny Desk Home Concert">
+                <img src="https://i.ytimg.com/vi/gFYAXsa7pe8/hqdefault.jpg" alt="BTS Tiny Desk Home Concert thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">BTS — Tiny Desk (Home) Concert (NPR Music)</div>
+              <p class="video-desc">Live band concert set streamed worldwide from Seoul, highlighting vocal performance and live arrangement in modern K-pop.</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=gFYAXsa7pe8" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube (NPR Music)</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <button class="yt-facade" type="button" data-yt-id="M74ypT_XdM4" data-yt-title="SEVENTEEN: Tiny Desk Concert" aria-label="Play SEVENTEEN Tiny Desk Concert">
+                <img src="https://i.ytimg.com/vi/M74ypT_XdM4/hqdefault.jpg" alt="SEVENTEEN Tiny Desk Concert thumbnail">
+                <span class="yt-play-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg></span>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">SEVENTEEN — Tiny Desk Concert (NPR Music)</div>
+              <p class="video-desc">Live concert performance showcasing K-pop group vocals, live band energy, and international audience engagement.</p>
+              <a class="video-source-link" href="https://www.youtube.com/watch?v=M74ypT_XdM4" target="_blank" rel="noopener noreferrer">
+                <span>Watch on YouTube (NPR Music)</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="survey">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 04 · Global survey data</span>
+          </div>
+          <h2 class="section-title">2025 Overseas Hallyu Survey findings</h2>
+          <p class="section-lead">
+            Published by the Ministry of Culture, Sports and Tourism on April 8, 2025, the survey measures how global interest in K-pop connects to broader Korean culture, language, and public perception.
+          </p>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat-card">
+            <span class="stat-label">Survey respondents</span>
+            <span class="stat-value">26,400</span>
+            <span class="stat-note">Surveyed Nov 29 – Dec 27, 2024</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Global regions covered</span>
+            <span class="stat-value">28</span>
+            <span class="stat-note">Across Asia, Europe, and the Americas</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">K-pop as top image of Korea</span>
+            <span class="stat-value">8 years</span>
+            <span class="stat-note">Consecutive first place since 2017</span>
+          </div>
+        </div>
+
+        <div class="data-layout">
+          <div class="chart-panel">
+            <div class="chart-head">
+              <h3 class="chart-title">Key global perception indicators (%)</h3>
+              <span class="chart-source">Source: MCST, Apr 8, 2025</span>
+            </div>
+
+            <div class="bar-list">
+              <div class="bar-row is-accent">
+                <div class="bar-label-line">
+                  <span class="bar-name">Favorability toward the Korean language</span>
+                  <span class="bar-pct">75.4%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill is-accent" style="width: 75.4%"></div></div>
+                <span class="bar-context">Highest cultural gateway signal — above the 70.3% average across all 12 categories</span>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label-line">
+                  <span class="bar-name">Overall favorability toward Korean cultural content</span>
+                  <span class="bar-pct">70.3%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 70.3%"></div></div>
+                <span class="bar-context">Share of respondents who reported liking Hallyu content overall</span>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label-line">
+                  <span class="bar-name">View Korean music as mainstream in their country</span>
+                  <span class="bar-pct">51.2%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 51.2%"></div></div>
+                <span class="bar-context">More than half of respondents described K-pop as part of mainstream local culture</span>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label-line">
+                  <span class="bar-name">Agree with negative views of the Korean Wave</span>
+                  <span class="bar-pct">37.5%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 37.5%"></div></div>
+                <span class="bar-context">Up 4.9 percentage points vs prior year — highlights the need for cultural depth</span>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label-line">
+                  <span class="bar-name">K-pop cited as first immediate image of Korea</span>
+                  <span class="bar-pct">17.8%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 17.8%"></div></div>
+                <span class="bar-context">Ranked first among all associations with Korea for 8 straight years</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="insight-panel">
+            <div>
+              <h3 class="chart-title" style="margin-bottom:16px;">What the numbers show</h3>
+              <ul class="insight-list">
+                <li class="insight-item">
+                  <span class="insight-heading">Gateway to traditional heritage</span>
+                  <p class="insight-text">Overseas fans who discover Korea through K-pop and K-dramas often expand their curiosity into traditional art, history, and language (NGII).</p>
+                </li>
+                <li class="insight-item">
+                  <span class="insight-heading">Language leads cultural interest</span>
+                  <p class="insight-text">At 75.4%, Korean language favorability outpaces overall Hallyu content favorability (70.3%), showing deeper cultural engagement beyond pop hits.</p>
+                </li>
+                <li class="insight-item">
+                  <span class="insight-heading">Commercial growth needs depth</span>
+                  <p class="insight-text">The 4.9-point rise in negative perception (37.5%) shows why preserving heritage alongside modern pop matters for lasting global respect.</p>
+                </li>
+              </ul>
+            </div>
+            <a class="citation-link" href="https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=511" target="_blank" rel="noopener noreferrer">
+              <span>Read original MCST press release</span>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparison">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 05 · Comparison &amp; preservation</span>
+          </div>
+          <h2 class="section-title">Two eras, one cultural identity</h2>
+          <p class="section-lead">
+            Placed side by side, traditional Korean folk music and modern K-pop serve distinct roles—yet neither erases the other.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Traditional Korean music (Gugak, Minyo, Pansori)</th>
+                <th>Modern K-pop</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="compare-dim">Origins</td>
+                <td class="compare-val">Collective village creation passed down orally through farming, rituals, and storytelling.</td>
+                <td class="compare-val">Late 1990s commercial genre built within South Korea's agency-idol entertainment system.</td>
+              </tr>
+              <tr>
+                <td class="compare-dim">Sound &amp; instruments</td>
+                <td class="compare-val">Acoustic voice, barrel drum (buk), regional tori modes, and rhythmic cycles (jangdan); later modified for orchestras.</td>
+                <td class="compare-val">Electronic music and hip-hop blended with pop, R&amp;B, rock, and jazz; gugak elements appear occasionally.</td>
+              </tr>
+              <tr>
+                <td class="compare-dim">Performance</td>
+                <td class="compare-val">Live community participation, solo storytelling with folding fan, and interactive audience chuimsae calls.</td>
+                <td class="compare-val">Synchronized group dancing, repeatable point choreography, high-budget music videos, and arena concerts.</td>
+              </tr>
+              <tr>
+                <td class="compare-dim">Distribution</td>
+                <td class="compare-val">Oral transmission, royal courts, village squares, and today national theaters and cultural archives.</td>
+                <td class="compare-val">Compact discs, broadcast TV, YouTube, social media platforms, and international streaming.</td>
+              </tr>
+              <tr>
+                <td class="compare-dim">Cultural role</td>
+                <td class="compare-val">Preserves regional history, Joseon-era values, and intangible heritage backed by UNESCO and 2024 law.</td>
+                <td class="compare-val">Leads Korea's global image (17.8%) and introduces millions of international fans to Korean language and heritage.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="outlook-grid">
+          <article class="prose-card">
+            <h3>Preserving traditional music</h3>
+            <p>
+              Because modern jobs have replaced most rural and household labor, local work songs are harder to pass down naturally to younger generations (E. Choi). Keeping traditional music alive relies on heritage protection for pansori and the July 2024 Gugak Promotion Act, which supports both classical performance and fusion gugak for new listeners.
+            </p>
+            <figure class="photo-card" style="margin-top:8px;">
+              <div class="figure-img-wrap">
+                <img src="media/photos/trad_05.jpg" alt="National Gugak Center traditional performance detail" data-zoom data-credit="National Gugak Center 'DADAM' — Photo: Lee Jeong Woo / MCST (CC BY-SA 2.0)">
+              </div>
+              <figcaption>
+                <span class="photo-meta">National Gugak Center stage preserving living gugak · Photo: Lee Jeong Woo / MCST (CC BY-SA 2.0)</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="prose-card">
+            <h3>Sustaining global K-pop</h3>
+            <p>
+              K-pop continues expanding Korean creativity abroad with institutional backing such as the Framework Act on the Promotion of Hallyu Industries and international events like My K-Festa (MCST). Still, the 2025 survey's 37.5% negative-view finding shows that lasting international respect depends on cultural depth alongside commercial hits.
+            </p>
+            <figure class="photo-card" style="margin-top:8px;">
+              <div class="figure-img-wrap">
+                <img src="media/photos/kpop_01.jpg" alt="Summer K-POP Festival live stage performance" data-zoom data-credit="2015 Summer K-POP Festival — Photo: Jeon Han / Korea.net (CC BY-SA 2.0)">
+              </div>
+              <figcaption>
+                <span class="photo-meta">Live K-pop festival stage in Seoul · Photo: Jeon Han / Korea.net (CC BY-SA 2.0)</span>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="container">
+        <div class="section-header">
+          <div class="chapter-meta">
+            <span class="seal-mark" aria-hidden="true"></span>
+            <span>Chapter 06 · Original sources &amp; media attribution</span>
+          </div>
+          <h2 class="section-title">Works cited and verified media credits</h2>
+          <p class="section-lead">
+            Every date, term, and statistic on this site is verified against eight official South Korean government (.go.kr) publications, paired with real photographs, licensed recordings, and official YouTube channels.
+          </p>
+        </div>
+
+        <div class="sources-grid">
+          <ol class="citation-list">
+            <li class="citation-item">
+              <span class="citation-org">National Folk Museum of Korea · Encyclopedia of Korean Folk Culture</span>
+              <p class="citation-text">Choi, Eun-sook. "향토민요(鄕土民謠) [Local Folk Songs]." 19 Aug. 2026.</p>
+              <a class="citation-link" href="https://folkency.nfm.go.kr/topic/detail/1047" target="_blank" rel="noopener noreferrer">https://folkency.nfm.go.kr/topic/detail/1047</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">National Archives of Korea · Korea of Record</span>
+              <p class="citation-text">Choi, Yu-jin. "대중가요 [Popular Songs]."</p>
+              <a class="citation-link" href="https://theme.archives.go.kr/next/koreaOfRecord/popSong.do" target="_blank" rel="noopener noreferrer">https://theme.archives.go.kr/next/koreaOfRecord/popSong.do</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">National Gugak Center · Gugak Dictionary</span>
+              <p class="citation-text">Kim, In-suk, and Sang-il Choi. "통속민요 [Popular Folk Songs]."</p>
+              <a class="citation-link" href="https://www.gugak.go.kr/ency/topic/view/831" target="_blank" rel="noopener noreferrer">https://www.gugak.go.kr/ency/topic/view/831</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">National Gugak Center · Gugak Dictionary</span>
+              <p class="citation-text">Kim, Yeong-un. "국악 [Korean Traditional Music]."</p>
+              <a class="citation-link" href="https://www.gugak.go.kr/ency/topic/view/2109" target="_blank" rel="noopener noreferrer">https://www.gugak.go.kr/ency/topic/view/2109</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">Korea Heritage Service · National Heritage Portal</span>
+              <p class="citation-text">Korea Heritage Service. "판소리 [Pansori]."</p>
+              <a class="citation-link" href="https://www.heritage.go.kr/heri/html/HtmlPage.do?pageNo=1_1_2_0&amp;pg=%2Funesco%2FCulHeritage%2FCulHeritage_02.jsp" target="_blank" rel="noopener noreferrer">https://www.heritage.go.kr/heri/html/HtmlPage.do (Pansori UNESCO entry)</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">Ministry of Culture, Sports and Tourism · Press Release</span>
+              <p class="citation-text">Ministry of Culture, Sports and Tourism. "The Growing Popularity and Diversification of Hallyu." 8 Apr. 2025.</p>
+              <a class="citation-link" href="https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=511" target="_blank" rel="noopener noreferrer">https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=511</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">National Folk Museum of Korea · Encyclopedia of Korean Folk Culture</span>
+              <p class="citation-text">National Folk Museum of Korea. "K-pop." 22 July 2026.</p>
+              <a class="citation-link" href="https://folkency.nfm.go.kr/en/topic/detail/11809" target="_blank" rel="noopener noreferrer">https://folkency.nfm.go.kr/en/topic/detail/11809</a>
+            </li>
+            <li class="citation-item">
+              <span class="citation-org">National Geographic Information Institute · National Atlas of Korea</span>
+              <p class="citation-text">National Geographic Information Institute. "The Korean Wave."</p>
+              <a class="citation-link" href="https://nationalatlas.ngii.go.kr/pages/page_1442.php" target="_blank" rel="noopener noreferrer">https://nationalatlas.ngii.go.kr/pages/page_1442.php</a>
+            </li>
+          </ol>
+
+          <aside class="credits-card">
+            <h3>Real photographs, audio, and social media video credits</h3>
+            <ul class="credits-list">
+              <li><strong>Traditional Music Audio:</strong> Miryang Arirang &amp; Jindo Arirang — Korea Copyright Commission (CC BY 4.0) via Wikimedia Commons.</li>
+              <li><strong>Official YouTube Videos:</strong> National Gugak Center (@gugak1951), UNESCO Intangible Cultural Heritage (Pansori &amp; Arirang), Samdo Samulnori, officialpsy, HYBE LABELS, and NPR Music Tiny Desk Concerts (BTS &amp; SEVENTEEN).</li>
+              <li><strong>National Gugak Center Photos:</strong> Lee Jeong Woo / MCST (CC BY-SA 2.0) — 'DADAM' Orchestra and Concert Stage.</li>
+              <li><strong>Pansori &amp; Palace Photos:</strong> Korea.net / KOCIS (CC BY-SA 2.0) — Changdeokgung Moonlight Tour &amp; National Theater Simcheongga; Republic of Korea (CC BY-SA 2.0) — World Pansori Festival 2023.</li>
+              <li><strong>Historical Photos:</strong> Kim Hong-do, The Musicians c. 1768 (Photo: Ismoon, CC BY-SA 4.0); Vintage 1940–1941 Philco Radio &amp; Phonograph (Photo: Joe Haupt, CC BY-SA 2.0).</li>
+              <li><strong>K-pop Photos:</strong> Crayon Pop at 2015 Summer K-POP Festival (Jeon Han / Korea.net, CC BY-SA 2.0); Red Velvet June 2024 (TV10, CC BY 3.0).</li>
+              <li><strong>Additional Cultural Archives:</strong> <a class="citation-link" href="https://www.youtube.com/@gugak1951" target="_blank" rel="noopener noreferrer">National Gugak Center YouTube</a> · <a class="citation-link" href="https://www.unesco.org/archives/multimedia/document-632" target="_blank" rel="noopener noreferrer">UNESCO Pansori Archive</a> · <a class="citation-link" href="https://theme.archives.go.kr/next/arirang/viewMain.do" target="_blank" rel="noopener noreferrer">National Archives Arirang</a> · <a class="citation-link" href="https://kbsarchive.com/" target="_blank" rel="noopener noreferrer">KBS Archive</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Korean Culture · Professor Hans Johnson</span>
+      <span>Designed by Aryal Sunil 2520117</span>
+    </div>
+  </footer>
+
+  <!-- Full-resolution photograph lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-resolution photograph view">
+    <div class="lightbox-box">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-bar">
+        <span class="photo-meta" id="lightbox-caption"></span>
+        <button class="btn btn-nav btn-secondary" id="lightbox-close" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
